@@ -2,7 +2,7 @@
 title: セッション終了後にアクセス可能な機密データ (Sensitive Data Accessible After Session Termination)
 id: MASWE-0024
 alias: session-termination
-requirement: "The app makes sensitive data inaccessible after session termination."
+requirement: "アプリはセッション終了後に機密データへアクセスできないようにしている。"
 platform: [android, ios]
 profiles: [L2, EUDIW]
 threat: MAS-THREAT-0024
