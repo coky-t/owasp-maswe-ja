@@ -2,7 +2,7 @@
 title: 生体要素の新規登録時に無効化されない暗号鍵 (Crypto Keys Not Invalidated on New Biometric Enrollment)
 id: MASWE-0022
 alias: crypto-keys-biometric-enrollment
-requirement: "The app invalidates keys after any enrollment of new biometric data."
+requirement: "アプリは新たな生体データの登録の後に鍵を無効化している。"
 platform: [android, ios]
 profiles: [L2, EUDIW]
 threat: MAS-THREAT-0022
