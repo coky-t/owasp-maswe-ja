@@ -2,7 +2,7 @@
 title: 重要なアクションに対する否認防止の欠如 (Lack of Non-Repudiation for Critical Actions)
 id: MASWE-0025
 alias: lack-of-non-repudiation
-requirement: "The app ensures non-repudiation for critical actions."
+requirement: "アプリは重要なアクションに対して否認防止を確保している。"
 platform: [android, ios]
 profiles: [L2, EUDIW]
 threat: MAS-THREAT-0025
