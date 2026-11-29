@@ -2,7 +2,7 @@
 title: 機密性の高いアクションで実装されていないステップアップ認証 (Step-Up Authentication Not Implemented for Sensitive Actions)
 id: MASWE-0023
 alias: step-up-auth
-requirement: "The app enforces step-up authentication before granting access to sensitive functionality."
+requirement: "アプリは機密性の高い機能へのアクセスを許可する前にステップアップ認証を強制している。"
 platform: [android, ios]
 profiles: [L2, EUDIW]
 threat: MAS-THREAT-0023
