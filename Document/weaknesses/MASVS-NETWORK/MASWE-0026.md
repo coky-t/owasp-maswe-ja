@@ -2,7 +2,7 @@
 title: 暗号化されていないネットワークトラフィック (Network Traffic Not Encrypted)
 id: MASWE-0026
 alias: cleartext-traffic
-requirement: "The app encrypts all network traffic."
+requirement: "アプリはすべてのネットワークトラフィックを暗号化している。"
 platform: [android, ios]
 profiles: [L1, L2, EUDIW]
 threat: MAS-THREAT-0026
