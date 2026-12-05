@@ -2,7 +2,7 @@
 title: 安全でない証明書バリデーション (Insecure Certificate Validation)
 id: MASWE-0027
 alias: insecure-cert-validation
-requirement: "The app validates certificates for all network traffic."
+requirement: "アプリはすべてのネットワークトラフィックにおいて証明書を検証している。"
 platform: [android, ios]
 profiles: [L1, L2, EUDIW]
 threat: MAS-THREAT-0027
