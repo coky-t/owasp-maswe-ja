@@ -2,7 +2,7 @@
 title: 安全でないアイデンティティのピン留め (Insecure Identity Pinning)
 id: MASWE-0028
 alias: insecure-pinning
-requirement: "The app correctly implements identity pinning."
+requirement: "アプリはアイデンティティのピン留めを適切に実装している。"
 platform: [android, ios]
 profiles: [L2, EUDIW]
 threat: MAS-THREAT-0028
